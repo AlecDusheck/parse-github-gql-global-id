@@ -19,6 +19,8 @@ jobs:
           node-version: 22
           cache: pnpm
           registry-url: https://registry.npmjs.org
+      # pnpm publish delegates to npm, and OIDC needs npm >= 11.5.1 (Node 22 ships npm 10).
+      - run: npm install -g npm@latest
       # setup-node writes `_authToken=${NODE_AUTH_TOKEN}` whenever registry-url is
       # set. With no token that reads as "auth configured", so the OIDC exchange
       # never runs and the publish PUT 404s. Drop the line and let OIDC take over.

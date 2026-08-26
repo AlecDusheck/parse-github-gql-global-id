@@ -1,0 +1,898 @@
+{
+  "AccountPlanChangeAuditEntry": { "prefix": "APCAE", "templates": [["apcae", "document_id"]] },
+  "Achievement": { "prefix": "AC", "templates": [["ac", "user_id", "id"]] },
+  "AchievementTier": { "prefix": "AT", "templates": [["at", "user_id", "id"]] },
+  "AddedToMergeQueueEvent": { "prefix": "ATMQE", "templates": [["amqe", "repo_id", "issue_id", "id"]] },
+  "AddedToProjectEvent": {
+    "prefix": "ATPE",
+    "templates": [
+      ["ratpe", "repo_id", "issue_id", "added_to_project_event_id"]
+    ]
+  },
+  "AddedToProjectV2Event": { "prefix": "ATPVTE", "templates": [["ratpvte", "repo_id", "issue_id", "id"]] },
+  "AgentTask": { "prefix": "MAT", "templates": [["mat", "owner_id", "agent_task_id"]] },
+  "App": {
+    "prefix": "A",
+    "templates": [
+      ["ua", "user_id", "app_id"],
+      ["oa", "org_id", "app_id"],
+      ["da", "dotcom_owner_id", "app_id"],
+      ["ea", "enterprise_id", "app_id"]
+    ]
+  },
+  "AssignedEvent": { "prefix": "AE", "templates": [["rae", "repo_id", "issue_id", "assigned_event_id"]] },
+  "AutoMergeDisabledEvent": { "prefix": "AMDE", "templates": [["amde", "repo_id", "issue_id", "id"]] },
+  "AutoMergeEnabledEvent": { "prefix": "AMEE", "templates": [["amee", "repo_id", "issue_id", "id"]] },
+  "AutoRebaseEnabledEvent": { "prefix": "AREE", "templates": [["aree", "repo_id", "issue_id", "id"]] },
+  "AutoSquashEnabledEvent": { "prefix": "ASEE", "templates": [["asee", "repo_id", "issue_id", "id"]] },
+  "AutomaticBaseChangeFailedEvent": {
+    "prefix": "ABCFE",
+    "templates": [
+      ["rabcfe", "repo_id", "issue_id", "automatic_base_change_failed_event_id"]
+    ]
+  },
+  "AutomaticBaseChangeSucceededEvent": {
+    "prefix": "ABCSE",
+    "templates": [
+      ["rabcse", "repo_id", "issue_id", "automatic_base_change_succeeded_event_id"]
+    ]
+  },
+  "BaseRefChangedEvent": {
+    "prefix": "BRCE",
+    "templates": [
+      ["rbrce", "repo_id", "issue_id", "base_ref_changed_event_id"]
+    ]
+  },
+  "BaseRefDeletedEvent": {
+    "prefix": "BRDE",
+    "templates": [
+      ["rbrde", "repo_id", "issue_id", "base_ref_deleted_event_id"]
+    ]
+  },
+  "BaseRefForcePushedEvent": {
+    "prefix": "BRFPE",
+    "templates": [
+      ["rbrfpe", "repo_id", "issue_id", "base_ref_force_pushed_event_id"]
+    ]
+  },
+  "Blob": { "prefix": "B", "templates": [["rb", "repo_id", "oid"]] },
+  "BlockedByAddedEvent": { "prefix": "BBAE", "templates": [["rbbae", "repo_id", "issue_id", "id"]] },
+  "BlockedByRemovedEvent": { "prefix": "BBRE", "templates": [["rbbre", "repo_id", "issue_id", "id"]] },
+  "BlockingAddedEvent": { "prefix": "BAE", "templates": [["rbae", "repo_id", "issue_id", "id"]] },
+  "BlockingRemovedEvent": { "prefix": "BRE", "templates": [["rbre", "repo_id", "issue_id", "id"]] },
+  "Bot": { "prefix": "BOT", "templates": [["b", "bot_id"]] },
+  "BranchProtectionRule": { "prefix": "BPR", "templates": [["bpr", "repository_id", "id"]] },
+  "BusinessAddOrganizationAuditEntry": { "prefix": "BAOAE", "templates": [["baoae", "document_id"]] },
+  "BypassForcePushAllowance": {
+    "prefix": "BFPA",
+    "templates": [
+      ["bfpa", "repo_id", "bypass_force_push_allowance_id"]
+    ]
+  },
+  "BypassPullRequestAllowance": {
+    "prefix": "BPRA",
+    "templates": [
+      ["bpra", "repo_id", "bypass_pull_request_allowance_id"]
+    ]
+  },
+  "CWE": { "prefix": "CWE", "templates": [["c", "id"]] },
+  "CheckRun": { "prefix": "CR", "templates": [["rcr", "repo_id", "check_run_id"]] },
+  "CheckSuite": { "prefix": "CS", "templates": [["rcs", "repo_id", "check_suite_id"]] },
+  "ClosedEvent": { "prefix": "CE", "templates": [["rce", "repo_id", "issue_id", "closed_event_id"]] },
+  "CodeOfConduct": {
+    "prefix": "COC",
+    "templates": [
+      ["rcoc", "repo_id", "code_of_conduct_id"],
+      ["coc", "code_of_conduct_id"]
+    ]
+  },
+  "Codespace": { "prefix": "CDS", "templates": [["cds", "id"]] },
+  "CommentDeletedEvent": {
+    "prefix": "CDE",
+    "templates": [
+      ["rcde", "repo_id", "issue_id", "comment_deleted_event_id"]
+    ]
+  },
+  "Commit": { "prefix": "C", "templates": [["rc", "repo_id", "oid"]] },
+  "CommitComment": { "prefix": "CC", "templates": [["rcc", "repo_id", "commit_comment_id"]] },
+  "CommitCommentThread": { "prefix": "CCT", "templates": [["r", "repository_id", "commit_oid", "path", "position"]] },
+  "Comparison": {
+    "prefix": "RCOMP",
+    "templates": [
+      ["rcomp", "repo_id", "base_repo_id", "head_repo_id", "base_revision", "head_revision"]
+    ]
+  },
+  "ConnectedEvent": { "prefix": "COE", "templates": [["rce", "repo_id", "issue_id", "connected_event_id"]] },
+  "ConvertToDraftEvent": {
+    "prefix": "CTDE",
+    "templates": [
+      ["rctde", "repo_id", "issue_id", "convert_to_draft_event_id"]
+    ]
+  },
+  "ConvertedFromDraftEvent": { "prefix": "CFDE", "templates": [["rcfde", "repo_id", "issue_id", "id"]] },
+  "ConvertedNoteToIssueEvent": {
+    "prefix": "CNTIE",
+    "templates": [
+      ["rcntie", "repo_id", "issue_id", "converted_note_to_issue_event_id"]
+    ]
+  },
+  "ConvertedToDiscussionEvent": {
+    "prefix": "CITDE",
+    "templates": [
+      ["citde", "repo_id", "issue_id", "converted_to_discussion_event_id"]
+    ]
+  },
+  "CopilotChatAttachment": { "prefix": "CCA", "templates": [["cca", "uploader_id", "signed_url", "id"]] },
+  "CopilotWorkFinishedEvent": {
+    "prefix": "CWFE",
+    "templates": [
+      ["rcwfe", "repo_id", "issue_id", "copilot_work_finished_event_id"]
+    ]
+  },
+  "CopilotWorkFinishedFailureEvent": {
+    "prefix": "CWFFE",
+    "templates": [
+      ["rcwffe", "repo_id", "issue_id", "copilot_work_finished_failure_event_id"]
+    ]
+  },
+  "CopilotWorkStartedEvent": {
+    "prefix": "CWSE",
+    "templates": [
+      ["rcwse", "repo_id", "issue_id", "copilot_work_started_event_id"]
+    ]
+  },
+  "CrossReferencedEvent": { "prefix": "CRE", "templates": [["rcre", "repo_id", "cross_referenced_event_id"]] },
+  "DemilestonedEvent": { "prefix": "DEME", "templates": [["rde", "repo_id", "issue_id", "demilestoned_event_id"]] },
+  "DependencyGraphManifest": { "prefix": "DGM", "templates": [["dgm", "repo_id", "id"]] },
+  "DeployedEvent": { "prefix": "DEE", "templates": [["rde", "repo_id", "issue_id", "deployed_event_id"]] },
+  "Deployment": { "prefix": "DE", "templates": [["rde", "repo_id", "deployment_id"]] },
+  "DeploymentEnvironmentChangedEvent": {
+    "prefix": "DECE",
+    "templates": [
+      ["rdece", "repo_id", "issue_id", "deployment_environment_changed_event_id"]
+    ]
+  },
+  "DeploymentReview": { "prefix": "DR", "templates": [["rdr", "repo_id", "deployment_review_id"]] },
+  "DeploymentStatus": { "prefix": "DES", "templates": [["rdes", "repo_id", "deployment_status_id"]] },
+  "DisconnectedEvent": { "prefix": "DIE", "templates": [["rde", "repo_id", "issue_id", "disconnected_event_id"]] },
+  "Discussion": { "prefix": "D", "templates": [["rd", "repo_id", "discussion_id"]] },
+  "DiscussionCategory": { "prefix": "DIC", "templates": [["rdc", "repo_id", "id"]] },
+  "DiscussionComment": { "prefix": "DC", "templates": [["rdc", "repo_id", "discussion_comment_id"]] },
+  "DiscussionPoll": { "prefix": "DP", "templates": [["rdp", "repo_id", "discussion_id", "discussion_poll_id"]] },
+  "DiscussionPollOption": {
+    "prefix": "DPO",
+    "templates": [
+      ["rdpo", "repo_id", "discussion_id", "discussion_poll_option_id"]
+    ]
+  },
+  "DraftIssue": {
+    "prefix": "DI",
+    "templates": [
+      ["odi", "org_id", "project_id", "draft_issue_id"],
+      ["udi", "user_id", "project_id", "draft_issue_id"]
+    ]
+  },
+  "Enterprise": { "prefix": "E", "templates": [["e", "enterprise_id"]] },
+  "EnterpriseAdministratorInvitation": {
+    "prefix": "EAI",
+    "templates": [
+      ["eeai", "enterprise_id", "enterprise_administrator_invitation_id"]
+    ]
+  },
+  "EnterpriseIdentityProvider": {
+    "prefix": "EIP",
+    "templates": [
+      ["eeip", "enterprise_id", "enterprise_identity_provider_id"]
+    ]
+  },
+  "EnterpriseMemberInvitation": {
+    "prefix": "EMI",
+    "templates": [
+      ["eemi", "enterprise_id", "enterprise_member_invitation_id"]
+    ]
+  },
+  "EnterpriseRepositoryInfo": { "prefix": "ERI", "templates": [["eri", "business_id", "id"]] },
+  "EnterpriseServerInstallation": {
+    "prefix": "ESI",
+    "templates": [
+      ["u", "user_id", "id"],
+      ["b", "business_id", "id"]
+    ]
+  },
+  "EnterpriseServerUserAccount": { "prefix": "ESUA", "templates": [["esua", "enterprise_installation_id", "id"]] },
+  "EnterpriseServerUserAccountEmail": {
+    "prefix": "ESUAE",
+    "templates": [
+      ["eesua", "enterprise_id", "enterprise_server_user_account_email_id"],
+      ["uesua", "user_id", "enterprise_server_user_account_email_id"],
+      ["oesua", "organization_id", "enterprise_server_user_account_email_id"]
+    ]
+  },
+  "EnterpriseServerUserAccountsUpload": {
+    "prefix": "ESUAU",
+    "templates": [
+      ["eesuau", "enterprise_id", "enterprise_server_user_accounts_upload_id"]
+    ]
+  },
+  "EnterpriseUserAccount": {
+    "prefix": "EUA",
+    "templates": [
+      ["eeua", "enterprise_id", "enterprise_user_account_id"]
+    ]
+  },
+  "Environment": { "prefix": "EN", "templates": [["en", "repo_id", "environment_id"]] },
+  "ExternalIdentity": {
+    "prefix": "EI",
+    "templates": [
+      ["eipei", "enterprise_id", "enterprise_identity_provider_id", "external_identity_id"],
+      ["oipei", "org_id", "org_identity_provider_id", "external_identity_id"]
+    ]
+  },
+  "Gate": { "prefix": "GA", "templates": [["g", "repository_id", "id"]] },
+  "GateRequest": { "prefix": "GR", "templates": [["gr", "repository_id", "id"]] },
+  "Gist": { "prefix": "G", "templates": [["g", "user_id", "repo_name"]] },
+  "GistComment": { "prefix": "GC", "templates": [["ugc", "user_id", "gist_id", "id"]] },
+  "HeadRefDeletedEvent": {
+    "prefix": "HRDE",
+    "templates": [
+      ["rhrde", "repo_id", "issue_id", "head_ref_deleted_event_id"]
+    ]
+  },
+  "HeadRefForcePushedEvent": {
+    "prefix": "HRFPE",
+    "templates": [
+      ["rhrfpe", "repo_id", "issue_id", "head_ref_force_pushed_event_id"]
+    ]
+  },
+  "HeadRefRestoredEvent": {
+    "prefix": "HRRE",
+    "templates": [
+      ["rhrre", "repo_id", "issue_id", "head_ref_restored_event_id"]
+    ]
+  },
+  "IpAllowListEntry": {
+    "prefix": "IALE",
+    "templates": [
+      ["eiale", "enterprise_id", "ip_allow_list_entry_id"],
+      ["oiale", "org_id", "ip_allow_list_entry_id"],
+      ["uaiale", "user_id", "application_id", "ip_allow_list_entry_id"],
+      ["oaiale", "org_id", "application_id", "ip_allow_list_entry_id"]
+    ]
+  },
+  "Issue": { "prefix": "I", "templates": [["ri", "repo_id", "issue_id"]] },
+  "IssueComment": { "prefix": "IC", "templates": [["ric", "repo_id", "issue_comment_id"]] },
+  "IssueCommentPinnedEvent": { "prefix": "ICPE", "templates": [["ricpe", "repo_id", "issue_id", "id"]] },
+  "IssueCommentUnpinnedEvent": { "prefix": "ICUPE", "templates": [["ricupe", "repo_id", "issue_id", "id"]] },
+  "IssueCommentUpdateAuditEntry": { "prefix": "ICUAE", "templates": [["icuae", "document_id"]] },
+  "IssueFieldAddedEvent": { "prefix": "IFAE", "templates": [["rifae", "repo_id", "issue_id", "id"]] },
+  "IssueFieldChangedEvent": { "prefix": "IFCE", "templates": [["rifce", "repo_id", "issue_id", "id"]] },
+  "IssueFieldDate": { "prefix": "IFD", "templates": [["ifd", "id"]] },
+  "IssueFieldDateValue": { "prefix": "IFDV", "templates": [["ifdv", "id"]] },
+  "IssueFieldNumber": { "prefix": "IFN", "templates": [["ifn", "id"]] },
+  "IssueFieldNumberValue": { "prefix": "IFNV", "templates": [["ifnv", "id"]] },
+  "IssueFieldRemovedEvent": { "prefix": "IFRE", "templates": [["rifre", "repo_id", "issue_id", "id"]] },
+  "IssueFieldSingleSelect": { "prefix": "IFSS", "templates": [["ifss", "id"]] },
+  "IssueFieldSingleSelectOption": { "prefix": "IFSSO", "templates": [["ifsso", "id"]] },
+  "IssueFieldSingleSelectValue": { "prefix": "IFSSV", "templates": [["ifssv", "id"]] },
+  "IssueFieldText": { "prefix": "IFT", "templates": [["ift", "id"]] },
+  "IssueFieldTextValue": { "prefix": "IFTV", "templates": [["iftv", "id"]] },
+  "IssueType": { "prefix": "IT", "templates": [["it", "owner_id", "id"]] },
+  "IssueTypeAddedEvent": { "prefix": "ITAE", "templates": [["ritae", "repo_id", "issue_id", "id"]] },
+  "IssueTypeChangedEvent": { "prefix": "ITCE", "templates": [["ritce", "repo_id", "issue_id", "id"]] },
+  "IssueTypeRemovedEvent": { "prefix": "ITRE", "templates": [["ritre", "repo_id", "issue_id", "id"]] },
+  "JsonAuditEntry": { "prefix": "JAE", "templates": [["jae", "document_id"]] },
+  "Label": { "prefix": "LA", "templates": [["rl", "repo_id", "label_id"]] },
+  "LabeledEvent": { "prefix": "LE", "templates": [["rle", "repo_id", "issue_id", "labeled_event_id"]] },
+  "Language": { "prefix": "LAN", "templates": [["l", "language_id"]] },
+  "LegacyMigration": { "prefix": "LM", "templates": [["um", "user_id", "id"], ["om", "org_id", "id"]] },
+  "License": { "prefix": "L", "templates": [["l", "license_key"]] },
+  "LinkedBranch": { "prefix": "LB", "templates": [["lb", "issue_id", "linked_branch_id"]] },
+  "LockedEvent": { "prefix": "LOE", "templates": [["rle", "repo_id", "issue_id", "locked_event_id"]] },
+  "Mannequin": { "prefix": "M", "templates": [["m", "mannequin_id"]] },
+  "MarkedAsDuplicateEvent": { "prefix": "MADE", "templates": [["rmade", "repo_id", "issue_id", "id"]] },
+  "MarketplaceCategory": { "prefix": "MC", "templates": [["mc", "marketplace_category_id"]] },
+  "MarketplaceListing": {
+    "prefix": "ML",
+    "templates": [
+      ["uaml", "user_id", "application_id", "marketplace_listing_id"],
+      ["oaml", "organization_id", "application_id", "marketplace_listing_id"],
+      ["uoaml", "user_id", "oauth_application_id", "marketplace_listing_id"],
+      ["ooaml", "organization_id", "oauth_application_id", "marketplace_listing_id"]
+    ]
+  },
+  "MarketplaceListingPlan": { "prefix": "MLP", "templates": [["mlp", "id"]] },
+  "MemberFeatureRequestNotification": { "prefix": "RAFN", "templates": [["rafn", "user_id", "id"]] },
+  "MembersCanDeleteReposClearAuditEntry": { "prefix": "MCDRCAE", "templates": [["mcdrcae", "document_id"]] },
+  "MembersCanDeleteReposDisableAuditEntry": { "prefix": "MCDRDAE", "templates": [["mcdrdae", "document_id"]] },
+  "MembersCanDeleteReposEnableAuditEntry": { "prefix": "MCDREAE", "templates": [["mcdreae", "document_id"]] },
+  "MentionedEvent": { "prefix": "MEE", "templates": [["rm", "repo_id", "issue_id", "id"]] },
+  "MergeQueue": { "prefix": "MQ", "templates": [["mq", "repository_id", "id"]] },
+  "MergeQueueEntry": {
+    "prefix": "MQE",
+    "templates": [
+      ["mqe", "repository_id", "pull_request_id", "queue_id", "id"]
+    ]
+  },
+  "MergedEvent": { "prefix": "ME", "templates": [["rme", "repo_id", "issue_id", "merged_event_id"]] },
+  "MigratableResource": { "prefix": "MR", "templates": [["mr", "id"]] },
+  "MigrationArchive": { "prefix": "MA", "templates": [["ma", "guid"]] },
+  "MigrationSource": {
+    "prefix": "MS",
+    "templates": [
+      ["ms", "id"],
+      ["ms_staging", "id"],
+      ["ms_review_lab", "id"],
+      ["ms_load_testing", "id"]
+    ]
+  },
+  "Milestone": { "prefix": "MI", "templates": [["rm", "repo_id", "milestone_id"]] },
+  "MilestonedEvent": { "prefix": "MIE", "templates": [["rme", "repo_id", "issue_id", "milestoned_event_id"]] },
+  "MobilePushNotificationSchedule": {
+    "prefix": "MPN",
+    "templates": [
+      ["umpn", "user_id", "mobile_push_notification_schedule_id"]
+    ]
+  },
+  "MovedColumnsInProjectEvent": { "prefix": "MCIPE", "templates": [["rmcip", "repo_id", "issue_id", "id"]] },
+  "NotificationFilter": {
+    "prefix": "NF",
+    "templates": [
+      ["ucnf", "user_id", "notification_filter_id"],
+      ["udnf", "user_id", "default_filter_id"]
+    ]
+  },
+  "NotificationThread": {
+    "prefix": "NT",
+    "templates": [
+      ["unt", "user_id", "notification_thread_id"],
+      ["cnt", "user_id", "composite_key"]
+    ]
+  },
+  "OIDCProvider": { "prefix": "OIDCP", "templates": [["bop", "enterprise_id", "oidc_provider_id"]] },
+  "OauthApplicationCreateAuditEntry": { "prefix": "OACAE", "templates": [["oacae", "document_id"]] },
+  "OauthApplicationDestroyAuditEntry": { "prefix": "OADAE", "templates": [["oadae", "document_id"]] },
+  "OauthApplicationResetSecretAuditEntry": { "prefix": "OARSAE", "templates": [["oarsae", "document_id"]] },
+  "OauthApplicationRevokeTokensAuditEntry": { "prefix": "OARTAE", "templates": [["oartae", "document_id"]] },
+  "OauthApplicationTransferAuditEntry": { "prefix": "OATAE", "templates": [["oatae", "document_id"]] },
+  "OrgAcceptBusinessInvitationAuditEntry": { "prefix": "OABIAE", "templates": [["oabiae", "document_id"]] },
+  "OrgAddBillingManagerAuditEntry": { "prefix": "OABMAE", "templates": [["oabmae", "document_id"]] },
+  "OrgAddMemberAuditEntry": { "prefix": "OAMAE", "templates": [["oamae", "document_id"]] },
+  "OrgAuditLogExportAuditEntry": { "prefix": "OALEAE", "templates": [["oaleae", "document_id"]] },
+  "OrgBillingSignupErrorAuditEntry": { "prefix": "OBSEAE", "templates": [["obseae", "document_id"]] },
+  "OrgBlockUserAuditEntry": { "prefix": "OBUAE", "templates": [["obuae", "document_id"]] },
+  "OrgCancelBusinessInvitationAuditEntry": { "prefix": "OCBIAE", "templates": [["ocbiae", "document_id"]] },
+  "OrgCancelInvitationAuditEntry": { "prefix": "OCIAE", "templates": [["ociae", "document_id"]] },
+  "OrgConfigDisableCollaboratorsOnlyAuditEntry": { "prefix": "OCDCOAE", "templates": [["ocdcoae", "document_id"]] },
+  "OrgConfigDisableContributorsOnlyAuditEntry": { "prefix": "OCDCTOAE", "templates": [["ocdctoae", "document_id"]] },
+  "OrgConfigDisableSockpuppetDisallowedAuditEntry": {
+    "prefix": "OCDSDAE",
+    "templates": [
+      ["ocdsdae", "document_id"]
+    ]
+  },
+  "OrgConfigEnableCollaboratorsOnlyAuditEntry": { "prefix": "OCECOAE", "templates": [["ocecoae", "document_id"]] },
+  "OrgConfigEnableContributorsOnlyAuditEntry": { "prefix": "OCECTOAE", "templates": [["ocectoae", "document_id"]] },
+  "OrgConfigEnableSockpuppetDisallowedAuditEntry": { "prefix": "OCESDAE", "templates": [["ocesdae", "document_id"]] },
+  "OrgCreateAuditEntry": { "prefix": "OCAE", "templates": [["ocae", "document_id"]] },
+  "OrgDisableOauthAppRestrictionsAuditEntry": { "prefix": "ODOARAE", "templates": [["odoarae", "document_id"]] },
+  "OrgDisableSamlAuditEntry": { "prefix": "ODSAE", "templates": [["odsae", "document_id"]] },
+  "OrgDisableTwoFactorRequirementAuditEntry": { "prefix": "ODTFRAE", "templates": [["odtfrae", "document_id"]] },
+  "OrgEnableOauthAppRestrictionsAuditEntry": { "prefix": "OEOARAE", "templates": [["oeoarae", "document_id"]] },
+  "OrgEnableSamlAuditEntry": { "prefix": "OESAE", "templates": [["oesae", "document_id"]] },
+  "OrgEnableTwoFactorRequirementAuditEntry": { "prefix": "OETFRAE", "templates": [["oetfrae", "document_id"]] },
+  "OrgInviteMemberAuditEntry": { "prefix": "OIMAE", "templates": [["oimae", "document_id"]] },
+  "OrgInviteToBusinessAuditEntry": { "prefix": "OITBAE", "templates": [["oitbae", "document_id"]] },
+  "OrgOauthAppAccessApprovedAuditEntry": { "prefix": "OOAAAAE", "templates": [["ooaaaae", "document_id"]] },
+  "OrgOauthAppAccessBlockedAuditEntry": { "prefix": "OOAABAE", "templates": [["ooaabae", "document_id"]] },
+  "OrgOauthAppAccessDeniedAuditEntry": { "prefix": "OOAADAE", "templates": [["ooaadae", "document_id"]] },
+  "OrgOauthAppAccessRequestedAuditEntry": { "prefix": "OOAARAE", "templates": [["ooaarae", "document_id"]] },
+  "OrgOauthAppAccessUnblockedAuditEntry": { "prefix": "OOAAUAE", "templates": [["ooaauae", "document_id"]] },
+  "OrgRemoveBillingManagerAuditEntry": { "prefix": "ORBMAE", "templates": [["orbmae", "document_id"]] },
+  "OrgRemoveMemberAuditEntry": { "prefix": "ORMAE", "templates": [["ormae", "document_id"]] },
+  "OrgRemoveOutsideCollaboratorAuditEntry": { "prefix": "OROCAE", "templates": [["orocae", "document_id"]] },
+  "OrgRenameAuditEntry": { "prefix": "ORAE", "templates": [["orae", "document_id"]] },
+  "OrgRestoreMemberAuditEntry": { "prefix": "ORSMAE", "templates": [["orsmae", "document_id"]] },
+  "OrgUnblockUserAuditEntry": { "prefix": "OUUAE", "templates": [["ouuae", "document_id"]] },
+  "OrgUpdateDefaultRepositoryPermissionAuditEntry": {
+    "prefix": "OUDRPAE",
+    "templates": [
+      ["oudrpae", "document_id"]
+    ]
+  },
+  "OrgUpdateMemberAuditEntry": { "prefix": "OUMAE", "templates": [["oumae", "document_id"]] },
+  "OrgUpdateMemberRepositoryCreationPermissionAuditEntry": {
+    "prefix": "OUMRCPAE",
+    "templates": [
+      ["oumrcpae", "document_id"]
+    ]
+  },
+  "OrgUpdateMemberRepositoryInvitationPermissionAuditEntry": {
+    "prefix": "OUMRIPAE",
+    "templates": [
+      ["oumripae", "document_id"]
+    ]
+  },
+  "Organization": { "prefix": "O", "templates": [["o", "id"]] },
+  "OrganizationIdentityProvider": {
+    "prefix": "OIP",
+    "templates": [
+      ["ooip", "organization_id", "organization_identity_provider_id"]
+    ]
+  },
+  "OrganizationInvitation": { "prefix": "OI", "templates": [["oi", "org_id", "organization_invitation_id"]] },
+  "OrganizationMigration": {
+    "prefix": "OM",
+    "templates": [
+      ["om", "id"],
+      ["om_staging", "id"],
+      ["om_review_lab", "id"]
+    ]
+  },
+  "Package": { "prefix": "P", "templates": [["rp", "repo_id", "package_id"]] },
+  "PackageFile": { "prefix": "PF", "templates": [["rpf", "repo_id", "package_file_id"]] },
+  "PackageTag": { "prefix": "PT", "templates": [["rpt", "repo_id", "package_tag_id"]] },
+  "PackageVersion": { "prefix": "PV", "templates": [["rpv", "repo_id", "package_id", "package_version_id"]] },
+  "ParentIssueAddedEvent": { "prefix": "PIAE", "templates": [["rpiae", "repo_id", "issue_id", "id"]] },
+  "ParentIssueRemovedEvent": { "prefix": "PIRE", "templates": [["rpire", "repo_id", "issue_id", "id"]] },
+  "Patch": { "prefix": "PCH", "templates": [["rpch", "patch_id"]] },
+  "PinnedDiscussion": { "prefix": "PID", "templates": [["rpid", "repo_id", "pinned_discussion_id"]] },
+  "PinnedEnvironment": { "prefix": "PEN", "templates": [["pen", "repo_id", "environment_id", "id"]] },
+  "PinnedEvent": { "prefix": "PE", "templates": [["rp", "repo_id", "issue_id", "id"]] },
+  "PinnedIssue": {
+    "prefix": "PIN",
+    "templates": [
+      ["urrpi", "user_id", "repository_id", "pinned_issue_id"],
+      ["orrpi", "organization_id", "repository_id", "pinned_issue_id"],
+      ["pi", "repository_id", "pinned_issue_id"]
+    ]
+  },
+  "PinnedIssueComment": {
+    "prefix": "PIC",
+    "templates": [
+      ["pic", "repository_id", "issue_id", "pinned_issue_comment_id"]
+    ]
+  },
+  "PrivateRepositoryForkingClearAuditEntry": { "prefix": "PRFCAE", "templates": [["prfcae", "document_id"]] },
+  "PrivateRepositoryForkingDisableAuditEntry": { "prefix": "PRFDAE", "templates": [["prfdae", "document_id"]] },
+  "PrivateRepositoryForkingEnableAuditEntry": { "prefix": "PRFEAE", "templates": [["prfeae", "document_id"]] },
+  "ProgrammaticAccessBot": { "prefix": "PABOT", "templates": [["pab", "programmatic_access_bot_id"]] },
+  "Project": {
+    "prefix": "PRO",
+    "templates": [
+      ["op", "org_id", "project_id"],
+      ["up", "user_id", "project_id"],
+      ["rp", "repo_id", "project_id"],
+      ["mp", "mannequin_id", "project_id"]
+    ]
+  },
+  "ProjectCard": {
+    "prefix": "PRC",
+    "templates": [
+      ["oppc", "org_id", "project_id", "project_card_id"],
+      ["uppc", "user_id", "project_id", "project_card_id"],
+      ["rppc", "repo_id", "project_id", "project_card_id"]
+    ]
+  },
+  "ProjectColumn": {
+    "prefix": "PC",
+    "templates": [
+      ["urpc", "user_id", "repository_id", "project_id", "project_column_id"],
+      ["orpc", "organization_id", "repository_id", "project_id", "project_column_id"],
+      ["upc", "user_id", "project_id", "project_column_id"],
+      ["opc", "organization_id", "project_id", "project_column_id"],
+      ["rpc", "repository_id", "project_id", "project_column_id"]
+    ]
+  },
+  "ProjectCreateAuditEntry": { "prefix": "PCAE", "templates": [["pcae", "document_id"]] },
+  "ProjectV2": { "prefix": "PVT", "templates": [["opvt", "owner_id", "id"], ["upvt", "owner_id", "id"]] },
+  "ProjectV2Field": {
+    "prefix": "PVTF",
+    "templates": [
+      ["opvtf", "owner_id", "project_id", "id"],
+      ["upvtf", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2Item": {
+    "prefix": "PVTI",
+    "templates": [
+      ["opvti", "owner_id", "project_id", "id"],
+      ["upvti", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2ItemFieldDateValue": {
+    "prefix": "PVTFDV",
+    "templates": [
+      ["opvtifdv", "owner_id", "project_id", "item_id", "id"],
+      ["upvtifdv", "owner_id", "project_id", "item_id", "id"]
+    ]
+  },
+  "ProjectV2ItemFieldIterationValue": {
+    "prefix": "PVTFIV",
+    "templates": [
+      ["opvtifiv", "owner_id", "project_id", "item_id", "id"],
+      ["upvtifiv", "owner_id", "project_id", "item_id", "id"]
+    ]
+  },
+  "ProjectV2ItemFieldNumberValue": {
+    "prefix": "PVTFNV",
+    "templates": [
+      ["opvtifnv", "owner_id", "project_id", "item_id", "id"],
+      ["upvtifnv", "owner_id", "project_id", "item_id", "id"]
+    ]
+  },
+  "ProjectV2ItemFieldSingleSelectValue": {
+    "prefix": "PVTFSV",
+    "templates": [
+      ["opvtifsv", "owner_id", "project_id", "item_id", "id"],
+      ["upvtifsv", "owner_id", "project_id", "item_id", "id"]
+    ]
+  },
+  "ProjectV2ItemFieldTextValue": {
+    "prefix": "PVTFTV",
+    "templates": [
+      ["opvtiftv", "owner_id", "project_id", "item_id", "id"],
+      ["upvtiftv", "owner_id", "project_id", "item_id", "id"]
+    ]
+  },
+  "ProjectV2ItemStatusChangedEvent": { "prefix": "PVTISC", "templates": [["rpvtisc", "repo_id", "issue_id", "id"]] },
+  "ProjectV2IterationField": {
+    "prefix": "PVTIF",
+    "templates": [
+      ["opvtif", "owner_id", "project_id", "id"],
+      ["upvtif", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2SingleSelectField": {
+    "prefix": "PVTSSF",
+    "templates": [
+      ["opvtssf", "owner_id", "project_id", "id"],
+      ["upvtssf", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2StatusUpdate": {
+    "prefix": "PVTSU",
+    "templates": [
+      ["opvtsu", "owner_id", "project_id", "id"],
+      ["upvtsu", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2View": {
+    "prefix": "PVTV",
+    "templates": [
+      ["opvtv", "owner_id", "project_id", "id"],
+      ["upvtv", "owner_id", "project_id", "id"]
+    ]
+  },
+  "ProjectV2Workflow": {
+    "prefix": "PWF",
+    "templates": [
+      ["opwf", "owner_id", "project_id", "id"],
+      ["upwf", "owner_id", "project_id", "id"]
+    ]
+  },
+  "PublicKey": {
+    "prefix": "PK",
+    "templates": [
+      ["uk", "user_id", "id"],
+      ["urrk", "user_id", "repository_id", "id"],
+      ["orrk", "organization_id", "repository_id", "id"],
+      ["rk", "repository_id", "id"]
+    ]
+  },
+  "PullRequest": { "prefix": "PR", "templates": [["rpr", "repo_id", "pull_request_id"]] },
+  "PullRequestCommit": { "prefix": "PURC", "templates": [["r", "repo_id", "pull_id", "commit_oid"]] },
+  "PullRequestCommitCommentThread": {
+    "prefix": "PRCCT",
+    "templates": [
+      ["rprcct", "repo_id", "pull_request_commit_comment_thread_id"]
+    ]
+  },
+  "PullRequestDiffEntry": { "prefix": "PRDE", "templates": [["prde", "pull_request_diff_entry_id"]] },
+  "PullRequestReview": { "prefix": "PRR", "templates": [["rprr", "repo_id", "pull_request_review_id"]] },
+  "PullRequestReviewComment": { "prefix": "PRRC", "templates": [["rprrc", "repo_id", "id"]] },
+  "PullRequestReviewThread": {
+    "prefix": "PRRT",
+    "templates": [
+      ["rprrt", "repo_id", "pull_request_review_thread_id"]
+    ]
+  },
+  "PullRequestThread": { "prefix": "PRT", "templates": [["rprt", "repo_id", "pull_request_thread_id"]] },
+  "Push": {
+    "prefix": "PSH",
+    "templates": [
+      ["urrp", "user_id", "repository_id", "push_id"],
+      ["orrp", "organization_id", "repository_id", "push_id"],
+      ["rp", "repository_id", "push_id"]
+    ]
+  },
+  "PushAllowance": {
+    "prefix": "PA",
+    "templates": [
+      ["parbp", "repo_id", "branch_protection_rule_id"],
+      ["paurbp", "repo_id", "user_id", "branch_protection_rule_id"],
+      ["patrbp", "repo_id", "team_id", "branch_protection_rule_id"],
+      ["paarbp", "repo_id", "application_id", "branch_protection_rule_id"]
+    ]
+  },
+  "Reaction": {
+    "prefix": "REA",
+    "templates": [
+      ["rccr", "repo_id", "commit_comment_id", "reaction_id"],
+      ["rir", "repo_id", "issue_id", "reaction_id"],
+      ["ricr", "repo_id", "issue_comment_id", "reaction_id"],
+      ["rprr", "repo_id", "pull_request_review_id", "reaction_id"],
+      ["rprrcr", "repo_id", "pull_request_review_comment_id", "reaction_id"],
+      ["rdr", "repo_id", "discussion_id", "reaction_id"],
+      ["rdcr", "repo_id", "discussion_comment_id", "reaction_id"],
+      ["rrr", "repo_id", "release_id", "reaction_id"],
+      ["rrar", "repo_id", "repository_advisory_id", "reaction_id"],
+      ["rracr", "repo_id", "repository_advisory_comment_id", "reaction_id"]
+    ]
+  },
+  "ReadyForReviewEvent": {
+    "prefix": "RFRE",
+    "templates": [
+      ["rrfre", "repo_id", "issue_id", "ready_for_review_event_id"]
+    ]
+  },
+  "Ref": { "prefix": "REF", "templates": [["rr", "repository_id", "qualified_name"]] },
+  "ReferencedEvent": { "prefix": "REFE", "templates": [["rre", "repo_id", "issue_id", "referenced_event_id"]] },
+  "Release": { "prefix": "RE", "templates": [["rr", "repo_id", "release_id"]] },
+  "ReleaseAsset": { "prefix": "RA", "templates": [["rra", "repo_id", "release_asset_id"]] },
+  "RemovedFromMergeQueueEvent": { "prefix": "RFMQE", "templates": [["rmde", "repo_id", "issue_id", "id"]] },
+  "RemovedFromProjectEvent": { "prefix": "RFPE", "templates": [["rrfp", "repo_id", "issue_id", "id"]] },
+  "RemovedFromProjectV2Event": { "prefix": "RFPVTE", "templates": [["rrfpvte", "repo_id", "issue_id", "id"]] },
+  "RenamedTitleEvent": { "prefix": "RTE", "templates": [["rrte", "repo_id", "issue_id", "renamed_title_event_id"]] },
+  "ReopenedEvent": { "prefix": "REE", "templates": [["rre", "repo_id", "issue_id", "reopened_event_id"]] },
+  "RepoAccessAuditEntry": { "prefix": "RAAE", "templates": [["raae", "document_id"]] },
+  "RepoAddMemberAuditEntry": { "prefix": "RAMAE", "templates": [["ramae", "document_id"]] },
+  "RepoAddTopicAuditEntry": { "prefix": "RATAE", "templates": [["ratae", "document_id"]] },
+  "RepoArchivedAuditEntry": { "prefix": "RARAE", "templates": [["rarae", "document_id"]] },
+  "RepoChangeMergeSettingAuditEntry": { "prefix": "RCMSAE", "templates": [["rcmsae", "document_id"]] },
+  "RepoConfigDisableAnonymousGitAccessAuditEntry": {
+    "prefix": "RCDAGAAE",
+    "templates": [
+      ["rcdagaae", "document_id"]
+    ]
+  },
+  "RepoConfigDisableCollaboratorsOnlyAuditEntry": { "prefix": "RCDCOAE", "templates": [["rcdcoae", "document_id"]] },
+  "RepoConfigDisableContributorsOnlyAuditEntry": { "prefix": "RCDCTOAE", "templates": [["rcdctoae", "document_id"]] },
+  "RepoConfigDisableSockpuppetDisallowedAuditEntry": {
+    "prefix": "RCDSDAE",
+    "templates": [
+      ["rcdsdae", "document_id"]
+    ]
+  },
+  "RepoConfigEnableAnonymousGitAccessAuditEntry": {
+    "prefix": "RCEAGAAE",
+    "templates": [
+      ["rceagaae", "document_id"]
+    ]
+  },
+  "RepoConfigEnableCollaboratorsOnlyAuditEntry": { "prefix": "RCECOAE", "templates": [["rcecoae", "document_id"]] },
+  "RepoConfigEnableContributorsOnlyAuditEntry": { "prefix": "RCECTOAE", "templates": [["rcectoae", "document_id"]] },
+  "RepoConfigEnableSockpuppetDisallowedAuditEntry": {
+    "prefix": "RCESDAE",
+    "templates": [
+      ["rcesdae", "document_id"]
+    ]
+  },
+  "RepoConfigLockAnonymousGitAccessAuditEntry": { "prefix": "RCLAGAAE", "templates": [["rclagaae", "document_id"]] },
+  "RepoConfigUnlockAnonymousGitAccessAuditEntry": {
+    "prefix": "RCUAGAAE",
+    "templates": [
+      ["rcuagaae", "document_id"]
+    ]
+  },
+  "RepoCreateAuditEntry": { "prefix": "RCAE", "templates": [["rcae", "document_id"]] },
+  "RepoDestroyAuditEntry": { "prefix": "RDAE", "templates": [["rdae", "document_id"]] },
+  "RepoDisableAuditEntry": { "prefix": "RDAAE", "templates": [["rdaae", "document_id"]] },
+  "RepoEnableAuditEntry": { "prefix": "REAE", "templates": [["reae", "document_id"]] },
+  "RepoPagesCnameAuditEntry": { "prefix": "RPCNAE", "templates": [["rpcnae", "document_id"]] },
+  "RepoPagesCreateAuditEntry": { "prefix": "RPCAE", "templates": [["rpcae", "document_id"]] },
+  "RepoPagesDestroyAuditEntry": { "prefix": "RPDAE", "templates": [["rpdae", "document_id"]] },
+  "RepoPagesHttpsRedirectDisabledAuditEntry": { "prefix": "RPHRDAE", "templates": [["rphrdae", "document_id"]] },
+  "RepoPagesHttpsRedirectEnabledAuditEntry": { "prefix": "RPHREAE", "templates": [["rphreae", "document_id"]] },
+  "RepoPagesPrivateAuditEntry": { "prefix": "RPPVAE", "templates": [["rppvae", "document_id"]] },
+  "RepoPagesPublicAuditEntry": { "prefix": "RPPAE", "templates": [["rppae", "document_id"]] },
+  "RepoPagesSourceAuditEntry": { "prefix": "RPSAE", "templates": [["rpsae", "document_id"]] },
+  "RepoRemoveMemberAuditEntry": { "prefix": "RRMAE", "templates": [["rrmae", "document_id"]] },
+  "RepoRemoveTopicAuditEntry": { "prefix": "RRTAE", "templates": [["rrtae", "document_id"]] },
+  "RepoRenameAuditEntry": { "prefix": "RRAE", "templates": [["rrae", "document_id"]] },
+  "RepoRestoreAuditEntry": { "prefix": "RSAE", "templates": [["rsae", "document_id"]] },
+  "RepoTransferAuditEntry": { "prefix": "RTAE", "templates": [["rtae", "document_id"]] },
+  "RepoTransferStartAuditEntry": { "prefix": "RTSAE", "templates": [["rtsae", "document_id"]] },
+  "RepoUnarchivedAuditEntry": { "prefix": "RUAE", "templates": [["ruae", "document_id"]] },
+  "RepoUpdateMemberAuditEntry": { "prefix": "RUMAE", "templates": [["rumae", "document_id"]] },
+  "Repository": { "prefix": "R", "templates": [["r", "id"]] },
+  "RepositoryAdvisory": { "prefix": "REPA", "templates": [["rra", "repo_id", "repository_advisory_id", "ghsa_id"]] },
+  "RepositoryAdvisoryComment": {
+    "prefix": "RAC",
+    "templates": [
+      ["rac", "repository_id", "repository_advisory_id", "id"]
+    ]
+  },
+  "RepositoryCustomProperty": { "prefix": "RCP", "templates": [["rcp", "source_type", "source_id", "id"]] },
+  "RepositoryDependabotAlertsThread": { "prefix": "RDAT", "templates": [["rdat", "repo_id", "id"]] },
+  "RepositoryFile": { "prefix": "RF", "templates": [["rf", "uploader_id", "id"]] },
+  "RepositoryInvitation": { "prefix": "RI", "templates": [["ri", "repo_id", "id"]] },
+  "RepositoryMigration": {
+    "prefix": "RM",
+    "templates": [
+      ["rm", "id"],
+      ["rm_staging", "id"],
+      ["rm_review_lab", "id"],
+      ["rm_load_testing", "id"]
+    ]
+  },
+  "RepositoryRule": { "prefix": "RRU", "templates": [["rru", "ruleset_id", "id"]] },
+  "RepositoryRuleset": { "prefix": "RRS", "templates": [["rrs", "source_type", "source_id", "id"]] },
+  "RepositoryRulesetBypassActor": { "prefix": "RRBA", "templates": [["rrba", "ruleset_id", "id"]] },
+  "RepositoryStack": { "prefix": "RS", "templates": [["rs", "repo_id", "repository_stack_id"]] },
+  "RepositoryTopic": { "prefix": "RT", "templates": [["rt", "repo_id", "repository_topic_id"]] },
+  "RepositoryVisibilityChangeClearAuditEntry": { "prefix": "RVCCAE", "templates": [["rvccae", "document_id"]] },
+  "RepositoryVisibilityChangeDisableAuditEntry": { "prefix": "RVCDAE", "templates": [["rvcdae", "document_id"]] },
+  "RepositoryVisibilityChangeEnableAuditEntry": { "prefix": "RVCEAE", "templates": [["rvceae", "document_id"]] },
+  "RepositoryVulnerabilityAlert": {
+    "prefix": "RVA",
+    "templates": [
+      ["rrva", "repo_id", "repository_vulnerability_alert_id"]
+    ]
+  },
+  "RequiredStatusCheck": {
+    "prefix": "RSC",
+    "templates": [
+      ["rrsc", "repo_id", "protected_branch_id", "id"],
+      ["rcrrsc", "repo_id", "source_type", "source_id", "rule_config_id", "context_hash"]
+    ]
+  },
+  "ReviewDismissalAllowance": {
+    "prefix": "RDA",
+    "templates": [
+      ["rrda", "repo_id", "review_dismissal_allowance_id"]
+    ]
+  },
+  "ReviewDismissedEvent": {
+    "prefix": "RDE",
+    "templates": [
+      ["rrde", "repo_id", "issue_id", "review_dismissed_event_id"]
+    ]
+  },
+  "ReviewRequest": { "prefix": "RR", "templates": [["rrr", "repo_id", "review_request_id"]] },
+  "ReviewRequestRemovedEvent": {
+    "prefix": "RRRE",
+    "templates": [
+      ["rrrre", "repo_id", "issue_id", "review_request_removed_event_id"]
+    ]
+  },
+  "ReviewRequestedEvent": {
+    "prefix": "RRE",
+    "templates": [
+      ["rrre", "repo_id", "issue_id", "review_requested_event_id"]
+    ]
+  },
+  "RuntimeAppDeploy": { "prefix": "RAD", "templates": [["rad", "id"]] },
+  "SavedCollection": { "prefix": "DSC", "templates": [["dsc", "saved_collection_id"]] },
+  "SavedReply": { "prefix": "SR", "templates": [["usr", "user_id", "saved_reply_id"]] },
+  "SavedView": { "prefix": "DSV", "templates": [["dsv", "saved_view_id"]] },
+  "SearchShortcut": { "prefix": "SSC", "templates": [["ssc", "search_shortcut_id"]] },
+  "SecurityAdvisory": { "prefix": "GSA", "templates": [["gsa", "ghsa_id", "id"]] },
+  "SponsorsActivity": {
+    "prefix": "SA",
+    "templates": [
+      ["usa", "user_id", "sponsors_activity_id"],
+      ["osa", "organization_id", "sponsors_activity_id"]
+    ]
+  },
+  "SponsorsListing": {
+    "prefix": "SL",
+    "templates": [
+      ["usl", "user_id", "sponsors_listing_id"],
+      ["osl", "organization_id", "sponsors_listing_id"]
+    ]
+  },
+  "SponsorsListingFeaturedItem": {
+    "prefix": "SLFI",
+    "templates": [
+      ["slfr", "repository_id", "sponsors_listing_featured_item_id"],
+      ["slfu", "user_id", "sponsors_listing_featured_item_id"]
+    ]
+  },
+  "SponsorsTier": {
+    "prefix": "ST",
+    "templates": [
+      ["ust", "user_id", "sponsors_tier_id"],
+      ["ost", "organization_id", "sponsors_tier_id"]
+    ]
+  },
+  "Sponsorship": {
+    "prefix": "S",
+    "templates": [
+      ["us", "user_id", "sponsorship_id"],
+      ["os", "organization_id", "sponsorship_id"]
+    ]
+  },
+  "SponsorshipNewsletter": {
+    "prefix": "SN",
+    "templates": [
+      ["usn", "user_id", "sponsorship_newsletter_id"],
+      ["osn", "organization_id", "sponsorship_newsletter_id"]
+    ]
+  },
+  "Status": { "prefix": "STA", "templates": [["rs", "repo_id", "status_oid"]] },
+  "StatusCheck": {
+    "prefix": "SCH",
+    "templates": [
+      ["sch", "repo_id", "id"],
+      ["sch_status", "repo_id", "id"],
+      ["sch_check_run", "repo_id", "id"],
+      ["sch_required", "repo_id", "id"],
+      ["sch_memory", "repo_id", "rule_config_id", "id"]
+    ]
+  },
+  "StatusCheckRollup": { "prefix": "SCR", "templates": [["rscr", "repo_id", "oid"]] },
+  "StatusContext": { "prefix": "SC", "templates": [["rsc", "repo_id", "status_context_id"]] },
+  "SubIssueAddedEvent": { "prefix": "SIAE", "templates": [["rsiae", "repo_id", "issue_id", "id"]] },
+  "SubIssueRemovedEvent": { "prefix": "SIRE", "templates": [["rsire", "repo_id", "issue_id", "id"]] },
+  "SubscribedEvent": { "prefix": "SE", "templates": [["rse", "repo_id", "issue_id", "subscribed_event_id"]] },
+  "Tag": { "prefix": "TA", "templates": [["t", "repo_id", "oid"]] },
+  "Team": { "prefix": "T", "templates": [["t", "organization_id", "id"]] },
+  "TeamAddMemberAuditEntry": { "prefix": "TAMAE", "templates": [["tamae", "document_id"]] },
+  "TeamAddRepositoryAuditEntry": { "prefix": "TARAE", "templates": [["tarae", "document_id"]] },
+  "TeamChangeParentTeamAuditEntry": { "prefix": "TCPTAE", "templates": [["tcptae", "document_id"]] },
+  "TeamChangePrivacyAuditEntry": { "prefix": "TCPAE", "templates": [["tcpae", "document_id"]] },
+  "TeamCreateAuditEntry": { "prefix": "TCAE", "templates": [["tcae", "document_id"]] },
+  "TeamDashboard": { "prefix": "TDB", "templates": [["tdb", "organization_id", "team_id", "team_dashboard_id"]] },
+  "TeamDeleteAuditEntry": { "prefix": "TDLAE", "templates": [["tdlae", "document_id"]] },
+  "TeamDestroyAuditEntry": { "prefix": "TDAE", "templates": [["tdae", "document_id"]] },
+  "TeamRemoveMemberAuditEntry": { "prefix": "TRMAE", "templates": [["trmae", "document_id"]] },
+  "TeamRemoveRepositoryAuditEntry": { "prefix": "TRRAE", "templates": [["trrae", "document_id"]] },
+  "TeamRenameAuditEntry": { "prefix": "TRAE", "templates": [["trae", "document_id"]] },
+  "TeamSearchShortcut": { "prefix": "TSC", "templates": [["tsc", "team_search_shortcut_id"]] },
+  "TeamUpdatePermissionAuditEntry": { "prefix": "TUPAE", "templates": [["tupae", "document_id"]] },
+  "TeamUpdateRepositoryPermissionAuditEntry": { "prefix": "TURPAE", "templates": [["turpae", "document_id"]] },
+  "Topic": { "prefix": "TO", "templates": [["t", "topic_name"]] },
+  "TransferredEvent": { "prefix": "TRE", "templates": [["rt", "repo_id", "issue_id", "id"]] },
+  "Tree": { "prefix": "TREE", "templates": [["rt", "repo_id", "oid"]] },
+  "UnassignedEvent": { "prefix": "UNE", "templates": [["rue", "repo_id", "issue_id", "unassigned_event_id"]] },
+  "UnlabeledEvent": { "prefix": "UNLE", "templates": [["rue", "repo_id", "issue_id", "unlabeled_event_id"]] },
+  "UnlockedEvent": { "prefix": "UNLOE", "templates": [["ru", "repo_id", "issue_id", "id"]] },
+  "UnmarkedAsDuplicateEvent": { "prefix": "UADE", "templates": [["ruad", "repo_id", "issue_id", "id"]] },
+  "UnpinnedEvent": { "prefix": "UNPE", "templates": [["rue", "repo_id", "issue_id", "unpinned_event_id"]] },
+  "UnsubscribedEvent": { "prefix": "UE", "templates": [["rue", "repo_id", "issue_id", "unsubscribed_event_id"]] },
+  "User": { "prefix": "U", "templates": [["u", "id"]] },
+  "UserAddEmailAuditEntry": { "prefix": "UAEAE", "templates": [["uaeae", "document_id"]] },
+  "UserAsset": { "prefix": "UA", "templates": [["ua", "user_id", "id"]] },
+  "UserBlockedEvent": { "prefix": "UBE", "templates": [["rube", "repo_id", "issue_id", "user_blocked_event_id"]] },
+  "UserContentEdit": {
+    "prefix": "UCE",
+    "templates": [
+      ["rcce", "repo_id", "commit_comment_id", "id"],
+      ["rie", "repo_id", "issue_id", "id"],
+      ["rice", "repo_id", "issue_comment_id", "id"],
+      ["rprr", "repo_id", "pull_request_review_id", "id"],
+      ["rprrce", "repo_id", "pull_request_review_comment_id", "id"],
+      ["rde", "repo_id", "discussion_id", "id"],
+      ["rdce", "repo_id", "discussion_comment_id", "id"],
+      ["rrae", "repo_id", "repository_advisory_id", "id"],
+      ["rrace", "repo_id", "repository_advisory_comment_id", "id"],
+      ["rgce", "user_id", "gist_id", "id"]
+    ]
+  },
+  "UserDashboard": { "prefix": "UD", "templates": [["ud", "user_id", "id"]] },
+  "UserList": { "prefix": "UL", "templates": [["ul", "user_id", "user_list_id"]] },
+  "UserNamespaceRepository": { "prefix": "UNR", "templates": [["ri", "user_namespace_repository_id"]] },
+  "UserStatus": { "prefix": "US", "templates": [["us", "user_id", "user_status_id"]] },
+  "UserStatusUpdateAuditEntry": { "prefix": "USUAE", "templates": [["usuae", "document_id"]] },
+  "VerifiableDomain": { "prefix": "VD", "templates": [["b", "business_id", "id"], ["o", "org_id", "id"]] },
+  "Workflow": { "prefix": "W", "templates": [["r", "repo_id", "id"]] },
+  "WorkflowRun": {
+    "prefix": "WFR",
+    "templates": [
+      ["urwr", "user_id", "repository_id", "workflow_run_id"],
+      ["orwr", "organization_id", "repository_id", "workflow_run_id"],
+      ["wr", "repository_id", "id"]
+    ]
+  },
+  "WorkflowRunFile": { "prefix": "WFRF", "templates": [["wfrf", "id"]] }
+}

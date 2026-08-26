@@ -19,6 +19,10 @@ jobs:
           node-version: 22
           cache: pnpm
           registry-url: https://registry.npmjs.org
+      # setup-node writes `_authToken=${NODE_AUTH_TOKEN}` whenever registry-url is
+      # set. With no token that reads as "auth configured", so the OIDC exchange
+      # never runs and the publish PUT 404s. Drop the line and let OIDC take over.
+      - run: sed -i '/_authToken/d' "${RUNNER_TEMP}/.npmrc"
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm build

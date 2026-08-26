@@ -72,6 +72,10 @@ const collectNodes = (value: unknown, found: Array<{ type: string; id: string }>
   return found;
 };
 
+/** GitHub App tokens (CI's GITHUB_TOKEN) cannot read some public resources. */
+const isInaccessible = (errors?: ReadonlyArray<{ message: string }>) =>
+  errors?.some((error) => /not accessible by integration/i.test(error.message)) ?? false;
+
 /** Every GraphQL type this run has seen a real ID for. */
 const seenTypes = new Set<string>();
 
@@ -206,9 +210,9 @@ describe('node IDs against the live GitHub API', { timeout: 120000 }, () => {
       expect(seenTypes.size, [...seenTypes].sort().join(', ')).toBeGreaterThan(30);
     });
 
-    it('round-trips IDs for discussions, gists, and sponsor listings', async () => {
+    it('round-trips discussion IDs', async () => {
       const result = await graphql(`{
-        discussions: repository(owner: "vercel", name: "next.js") {
+        repository(owner: "vercel", name: "next.js") {
           discussions(first: 3) {
             nodes {
               __typename id
@@ -217,9 +221,22 @@ describe('node IDs against the live GitHub API', { timeout: 120000 }, () => {
             }
           }
         }
-        gists: user(login: "defunkt") { gists(first: 3) { nodes { __typename id comments(first: 2) { nodes { __typename id } } } } }
+      }`);
+      expect(result.errors).toBeUndefined();
+
+      const found = collectNodes(result.data);
+      expect(found.length).toBeGreaterThan(0);
+      for (const { type, id } of found) expectRoundTrip(type, id);
+    });
+
+    it('round-trips gist and sponsor listing IDs', async (ctx) => {
+      const result = await graphql(`{
+        gists: user(login: "defunkt") {
+          gists(first: 3) { nodes { __typename id comments(first: 2) { nodes { __typename id } } } }
+        }
         sponsors: user(login: "sindresorhus") { sponsorsListing { __typename id } }
       }`);
+      if (isInaccessible(result.errors)) ctx.skip('token cannot read gists or sponsor listings');
       expect(result.errors).toBeUndefined();
 
       const found = collectNodes(result.data);
@@ -320,10 +337,11 @@ describe('node IDs against the live GitHub API', { timeout: 120000 }, () => {
       }
     });
 
-    it('crafts a gist ID from its owner and name', async () => {
+    it('crafts a gist ID from its owner and name', async (ctx) => {
       const result = await graphql(`{
         user(login: "defunkt") { databaseId gists(first: 1) { nodes { id name } } }
       }`);
+      if (isInaccessible(result.errors)) ctx.skip('token cannot read gists');
       const user = z
         .object({
           databaseId: z.number(),
@@ -395,13 +413,14 @@ describe('node IDs against the live GitHub API', { timeout: 120000 }, () => {
   });
 
   it('round-trips the authenticated viewer, which may be a User or a Bot', async () => {
-    const result = await graphql('{ viewer { __typename id databaseId } }');
-    const viewer = z
-      .object({ __typename: z.string(), id: z.string(), databaseId: z.number() })
-      .parse(result.data?.['viewer']);
+    const result = await graphql('{ viewer { id databaseId } }');
+    const viewer = z.object({ id: z.string(), databaseId: z.number() }).parse(result.data?.['viewer']);
 
-    expectRoundTrip(viewer.__typename, viewer.id);
+    // An app token's viewer reports `__typename: User` but is issued a `BOT_` ID,
+    // so trust the prefix rather than the GraphQL type.
+    const decoded = decodeNodeId(viewer.id);
+    expect(decoded.typeName).toBeOneOf(['User', 'Bot']);
     expect(extractDatabaseId(viewer.id)).toBe(viewer.databaseId);
-    expect(encodeNodeId(viewer.__typename, viewer.databaseId)).toBe(viewer.id);
+    expect(encodeNodeId(decoded.typeName!, viewer.databaseId)).toBe(viewer.id);
   });
 });
